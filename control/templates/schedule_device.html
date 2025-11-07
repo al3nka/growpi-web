@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Schedule Device</title>
+</head>
+<body>
+
+</body>
+  <h2>Schedule Device Control</h2>
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save schedule</button>
+  </form>
+
+</html>

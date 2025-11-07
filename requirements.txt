@@ -1,0 +1,6 @@
+Django>=5.0
+requests==2.32.5
+celery==5.5.3
+redis==7.0.0
+tenacity==9.1.2
+django-celery-beat==2.8.1
